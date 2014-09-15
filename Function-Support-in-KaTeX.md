@@ -210,7 +210,7 @@ Arrows
 Spacing functions
 
 `\!`
-`\ `
+<code>\ </code>
 `\,`
 `\:`
 `\;`
