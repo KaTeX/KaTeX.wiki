@@ -85,9 +85,17 @@ Math operators
 
 Fraction functions
 
+`\over`
 `\frac`
 `\dfrac`
 `\tfrac`
+
+Binomial functions
+
+`\choose`
+`\binom`
+`\dbinom`
+`\tbinom`
 
 Overlap functions
 
