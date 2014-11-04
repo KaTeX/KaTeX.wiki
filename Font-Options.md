@@ -13,14 +13,14 @@ Based on this information and what you want to support with your website, you mi
 
 For example, if you wanted to create a trimmed down version of KaTeX, you could only include the `woff` files and gain the most support with the least number of files. To do this:
 
-1. Set `@use-eot`, `@use-ttf`, and `@use-woff2` to `false` at the top of [static/fonts.less].
+1. Set `@use-eot`, `@use-ttf`, and `@use-woff2` to `false` at the top of [fonts.less](static/fonts.less).
 2. Rebuild KaTeX by running `make build` from the top-level directory.
-3. Delete all of the `.eot`, `.ttf`, and `.woff2` files from your fonts directory.
+3. Include only the `build/fonts/*.woff2` files in your distribution.
 
 ### Location of fonts
 
 The default build of KaTeX expects the KaTeX fonts to be located in a directory called `fonts` which is a sibling of the `katex.min.css` stylesheet. This can be changed as such:
 
-1. At the top of the [static/fonts.less] file, set `@font-folder` to the location of your fonts. You can use relative or absolute paths, so setting it to `"/fonts"` would cause it to search for the fonts in a root `fonts` folder, while `"../fonts"` would search in a `fonts` directory one level above the `katex.min.css` file.
+1. At the top of the [fonts.less](static/fonts.less) file, set `@font-folder` to the location of your fonts. You can use relative or absolute paths, so setting it to `"/fonts"` would cause it to search for the fonts in a root `fonts` folder, while `"../fonts"` would search in a `fonts` directory one level above the `katex.min.css` file.
 2. Rebuild KaTeX by running `make build` from the top-level directory.
 3. Use the newly generated `build/katex.min.css` file, and place the fonts where you indicated.
