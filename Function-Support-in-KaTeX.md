@@ -1,6 +1,15 @@
 This is a list of TeX functions supported by KaTeX. It is sorted into logical groups.
 
-Extraneous functions:
+Environments
+
+`array`
+`matrix`
+`bmatrix`
+`pmatrix`
+`vmatrix`
+`Vmatrix`
+
+Extraneous functions
 
 `\sqrt`
 `\text`
@@ -9,7 +18,7 @@ Extraneous functions:
 `\rule`
 `\KaTeX`
 
-Delimiter sizing functions:
+Delimiter sizing functions
 
 `\bigl`
 `\Bigl`
@@ -139,6 +148,8 @@ Escaped characters
 
 `\$`
 `\%`
+`\#`
+`\&`
 `\_`
 `\colon`
 
@@ -226,6 +237,7 @@ Spacing functions
 `\qquad`
 `\quad`
 `\space`
+`\phantom`
 
 Assorted Symbols
 
