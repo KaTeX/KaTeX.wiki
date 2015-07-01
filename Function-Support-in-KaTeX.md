@@ -8,6 +8,7 @@ Environments
 `pmatrix`
 `vmatrix`
 `Vmatrix`
+`cases`
 
 Extraneous functions
 
