@@ -84,6 +84,10 @@ Math operators
 `\biguplus`
 `\bigcap`
 `\bigcup`
+`\curlyvee`
+`\curlywedge`
+`\doublecap`
+`\doublecup`
 `\intop`
 `\prod`
 `\sum`
@@ -240,21 +244,31 @@ Spacing functions
 `\space`
 `\phantom`
 
+Circled Symbols
+
+`\circledast`
+`\circledcirc`
+`\circleddash`
+`\circledS`
+`\circledR`
+`\odot`
+`\oplus`
+`\otimes`
+`\oslash`
+
 Assorted Symbols
 
 `\surd`
 `\barwedge`
 `\veebar`
-`\odot`
-`\oplus`
-`\otimes`
-`\oslash`
-`\circledcirc`
+`\box`
 `\boxdot`
 `\bigtriangleup`
 `\bigtriangledown`
+`\checkmark`
 `\dagger`
 `\diamond`
+`\Diamond`
 `\star`
 `\triangleleft`
 `\triangleright`
@@ -262,6 +276,7 @@ Assorted Symbols
 `\infty`
 `\prime`
 `\triangle`
+`\yen`
 
 Delimiters
 
