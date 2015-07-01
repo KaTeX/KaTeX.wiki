@@ -228,7 +228,17 @@ Arrows
 
 `\gets`
 `\leftarrow`
+`\LeftArrow`
+`\leftrightarrow`
+`\Leftrightarrow`
 `\rightarrow`
+`\Rightarrow`
+`\nleftarrow`
+`\nLeftarrow`
+`\nleftrightarrow`
+`\nLeftrightarrow`
+`\nrightarrow`
+`\nRightarrow`
 `\to`
 
 Spacing functions
