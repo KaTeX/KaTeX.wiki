@@ -78,7 +78,19 @@ $ pdflatex
 *\show\TeX
 > \TeX=macro:
 ->T\kern -.1667em\lower .5ex\hbox {E}\kern -.125emX\@.
-<*> \show\TeX
+```
+
+Sometimes the macro is protected to make it robust, in which case the expansion *looks* almost like the original macro. The difference is that the expanded version contains a trailing space.
+There are [several ways](http://tex.stackexchange.com/q/17886) to examine such macros, e.g. using `\csname`.
+
+```
+*\show\LaTeX
+> \LaTeX=macro:
+->\protect \LaTeX  .
+
+*\expandafter\show\csname LaTeX \endcsname
+> \LaTeX =\long macro:
+->L\kern -.36em{\sbox \z@ T\vbox to\ht \z@ {\hbox {\check@mathfonts \fontsize \sf@size \z@ \math@fontsfalse \selectfont A}\vss }}\kern -.15em\TeX .
 ```
 
 ## Where to find the rules
