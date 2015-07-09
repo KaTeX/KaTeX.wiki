@@ -137,9 +137,9 @@ There are [several ways](http://tex.stackexchange.com/q/17886) to examine such m
 
 ## Where to find the rules
 
-Most things about TeX are described in The Tex Book by Knuth.
+Most things about TeX are described in [*The Tex Book* by Knuth](http://www.ctex.org/documents/shredder/src/texbook.pdf).
 Of course, one can also read the Web (the programming language) sources of TeX.
 
-For LaTeX, reading `latex.ltx` provides the definitions of most commands.
-For many math features, `amsmath.sty` and its dependencies are useful starting points.
+For LaTeX, reading [`latex.ltx`](http://mirror.ctan.org/macros/latex/unpacked/latex.ltx) provides the definitions of most commands.
+For many math features, `amsmath.sty` (or the corresponding documented source file [`amsmath.dtx`](http://mirror.ctan.org/macros/latex/required/amslatex/math/amsmath.dtx)) and its dependencies are useful starting points.
 All these files can be located easily with the help of the `kpsewhich` command line tool.
