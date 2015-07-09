@@ -5,6 +5,7 @@ Environments
 `array`
 `matrix`
 `bmatrix`
+`Bmatrix`
 `pmatrix`
 `vmatrix`
 `Vmatrix`
