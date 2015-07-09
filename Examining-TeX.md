@@ -30,6 +30,26 @@ $1+(2a+3)\showlists$
 \end{document}
 ```
 
+```
+### math mode entered at line 0
+\mathord
+.\fam0 1
+\mathbin
+.\fam0 +
+\mathopen
+.\fam0 (
+\mathord
+.\fam0 2
+\mathord
+.\fam1 a
+\mathbin
+.\fam0 +
+\mathord
+.\fam0 3
+\mathclose
+.\fam0 )
+```
+
 In particular, this shows the classification of atoms into the types
 ord, op, bin, rel, open, close, punct and inner,
 which is required in several places in KaTeX code.
@@ -50,13 +70,35 @@ looking at the box structure may be helpful.
 \tracingonline=1
 \showboxbreadth=\maxdimen
 \showboxdepth=\maxdimen
-\setbox0=\vbox{$$ 1 + 2 $$}
-\showbox0
+\newbox\showy
+\setbox\showy=\vbox{$$ 1 + 2 $$}
+\showbox\showy
 \end{document}
 ```
 
 You can pipe the result to `awk '/> \\box.=/,/^$/{print}'`
 to extract the box from the rest of the output.
+
+```
+> \box0=
+\vbox(18.83333+0.0)x345.0
+.\hbox(0.0+0.0)x345.0, glue set 330.0fil
+..\hbox(0.0+0.0)x15.0
+..\penalty 10000
+..\glue(\parfillskip) 0.0 plus 1.0fil
+..\glue(\rightskip) 0.0
+.\penalty 10000
+.\glue(\abovedisplayshortskip) 0.0 plus 3.0
+.\glue(\baselineskip) 5.55556
+.\hbox(6.44444+0.83333)x22.22217, shifted 161.38892, display
+..\OT1/cmr/m/n/10 1
+..\glue(\medmuskip) 2.22217 plus 1.11108 minus 2.22217
+..\OT1/cmr/m/n/10 +
+..\glue(\medmuskip) 2.22217 plus 1.11108 minus 2.22217
+..\OT1/cmr/m/n/10 2
+.\penalty 0
+.\glue(\belowdisplayshortskip) 6.0 plus 3.0 minus 3.0
+```
 
 ## Other tracing
 
