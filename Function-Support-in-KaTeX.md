@@ -261,7 +261,7 @@ Circled Symbols
 `\circledcirc`
 `\circleddash`
 `\circledS`
-`\circledR`*
+`\circledR`
 `\odot`
 `\oplus`
 `\otimes`
@@ -276,7 +276,7 @@ Assorted Symbols
 `\boxdot`
 `\bigtriangleup`
 `\bigtriangledown`
-`\checkmark`*
+`\checkmark`
 `\dagger`
 `\diamond`
 `\Diamond`
@@ -317,4 +317,4 @@ Delimiters
 `\rvert`
 
 <hr/>
-*Committed to master by not part of the most current release.
+*Committed to master but not part of the most current release.
