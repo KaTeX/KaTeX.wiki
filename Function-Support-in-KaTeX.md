@@ -136,6 +136,8 @@ Style change functions
 `\textstyle`
 `\scriptstyle`
 `\scriptscriptstyle`
+`\limits`*
+`\nolimits`*
 
 Accent functions
 
