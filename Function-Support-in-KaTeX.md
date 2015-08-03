@@ -317,6 +317,10 @@ Delimiters
 `\lvert`
 `\rangle`
 `\rvert`
+`\lgroup`
+`\rgroup`
+`\lmoustache`
+`\rmoustache`
 
 <hr/>
 *Committed to master but not part of the most current release.
