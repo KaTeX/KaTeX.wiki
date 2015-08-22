@@ -246,18 +246,18 @@ Arrows
 
 Font functions
 
-`\mathrm`
-`\mathit`
-`\mathbf`
-`\mathbb`
-`\mathcal`
-`\mathfrak`
-`\mathscr`
-`\mathsf`
-`\mathtt`
-`\Bbb`
-`\bold`
-`\frak`
+`\mathrm`*
+`\mathit`*
+`\mathbf`*
+`\mathbb`*
+`\mathcal`*
+`\mathfrak`*
+`\mathscr`*
+`\mathsf`*
+`\mathtt`*
+`\Bbb`*
+`\bold`*
+`\frak`*
 
 Spacing functions
 
