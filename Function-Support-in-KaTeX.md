@@ -244,6 +244,21 @@ Arrows
 `\nRightarrow`
 `\to`
 
+Font functions
+
+`\mathrm`
+`\mathit`
+`\mathbf`
+`\mathbb`
+`\mathcal`
+`\mathfrak`
+`\mathscr`
+`\mathsf`
+`\mathtt`
+`\Bbb`
+`\bold`
+`\frak`
+
 Spacing functions
 
 `\!`
