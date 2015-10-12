@@ -305,6 +305,8 @@ Assorted Symbols
 `\prime`
 `\triangle`
 `\yen`
+`\imath`
+`\jmath`
 
 Delimiters
 
