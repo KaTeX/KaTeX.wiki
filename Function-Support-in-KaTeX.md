@@ -98,6 +98,12 @@ Math operators
 `\bigsqcup`
 `\smallint`
 
+Logic operators
+
+`\forall`
+`\exists`
+`\nexists`
+
 Fraction functions
 
 `\over`
