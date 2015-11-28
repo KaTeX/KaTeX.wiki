@@ -10,6 +10,7 @@ Environments
 `vmatrix`
 `Vmatrix`
 `cases`
+`aligned`*
 
 Extraneous functions
 
