@@ -410,6 +410,8 @@ Delimiters
 `\rgroup`
 `\lmoustache`
 `\rmoustache`
+`\lVert`
+`\rVert`
 
 <hr/>
 *Committed to master but not part of the most current release.
