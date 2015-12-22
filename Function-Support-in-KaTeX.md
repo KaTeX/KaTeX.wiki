@@ -238,20 +238,52 @@ Relations
 
 Arrows
 
+`\circlearrowleft`
+`\circlearrowright`
+`\curvearrowleft`
+`\curvearrowright`
+`\dashleftarrow`
+`\dashrightarrow`
+`\downdownarrows`
+`\downharpoonleft`
+`\downharpoonright`
 `\gets`
+`\leadsto`
 `\leftarrow`
-`\LeftArrow`
+`\Leftarrow`
+`\leftarrowtail`
+`\leftleftarrows`
 `\leftrightarrow`
 `\Leftrightarrow`
-`\rightarrow`
-`\Rightarrow`
+`\leftrightarrows`
+`\leftrightharpoons`
+`\leftrightsquigarrow`
+`\Lleftarrow`
+`\looparrowleft`
+`\looparrowright`
+`\Lsh`
+`\mapsto`
 `\nleftarrow`
 `\nLeftarrow`
 `\nleftrightarrow`
 `\nLeftrightarrow`
 `\nrightarrow`
 `\nRightarrow`
+`\restriction`
+`\rightarrow`
+`\Rightarrow`
+`\rightarrowtail`
+`\rightleftarrows`
+`\rightrightarrows`
+`\rightsquigarrow`
+`\Rrightarrow`
+`\Rsh`
 `\to`
+`\twoheadleftarrow`
+`\twoheadrightarrow`
+`\upharpoonleft`
+`\upharpoonright`
+`\upuparrows`
 
 Font functions
 
