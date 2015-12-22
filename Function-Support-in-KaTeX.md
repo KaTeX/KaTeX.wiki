@@ -295,27 +295,57 @@ Circled Symbols
 
 Assorted Symbols
 
-`\surd`
+`\angle`
+`\backprime`
 `\barwedge`
-`\veebar`
+`\beth`
+`\bigstar`
+`\bigtriangledown`
+`\bigtriangleup`
+`\blacklozenge`
+`\blacksquare`
+`\blacktriangle`
+`\blacktriangledown`
 `\Box`
 `\boxdot`
-`\bigtriangleup`
-`\bigtriangledown`
 `\checkmark`
+`\complement`
 `\dagger`
+`\daleth`
+`\diagdown`
+`\diagup`
 `\diamond`
 `\Diamond`
+`\digamma`
+`\emptyset`
+`\eth`
+`\Finv`
+`\gimel`
+`\hslash`
+`\imath`
+`\infty`
+`\jmath`
+`\lnot`
+`\lozenge`
+`\measuredangle`
+`\mho`
+`\neg`
+`\partial`
+`\prime`
+`\sphericalangle`
+`\square`
 `\star`
+`\surd`
+`\top`
+`\triangle`
+`\triangledown`
 `\triangleleft`
 `\triangleright`
-`\angle`
-`\infty`
-`\prime`
-`\triangle`
+`\varkappa`
+`\varnothing`
+`\vdots`
+`\veebar`
 `\yen`
-`\imath`
-`\jmath`
 
 Delimiters
 
