@@ -296,7 +296,7 @@ Assorted Symbols
 `\surd`
 `\barwedge`
 `\veebar`
-`\box`
+`\Box`
 `\boxdot`
 `\bigtriangleup`
 `\bigtriangledown`
