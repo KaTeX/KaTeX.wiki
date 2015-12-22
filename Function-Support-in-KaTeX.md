@@ -223,39 +223,18 @@ Binary math operations
 Relations
 
 `\approx`
-`\boxminus`
-`\boxplus`
-`\boxtimes`
-`\Cap`
-`\cap`
 `\cong`
-`\Cup`
-`\cup`
-`\divideontimes`
-`\dotplus`
-`\doublebarwedge`
 `\ge`
 `\geq`
-`\in`
-`\intercal`
-`\land`
 `\le`
-`\leftthreetimes`
 `\leq`
-`\lor`
-`\ltimes`
 `\ncong`
 `\ne`
 `\neq`
 `\ngeq`
 `\nleq`
-`\rhd`
-`\rightthreetimes`
-`\rtimes`
-`\setminus`
-`\smallsetminus`
-`\vee`
-`\wedge`
+`\in`
+
 
 Arrows
 
