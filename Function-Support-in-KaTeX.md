@@ -86,10 +86,6 @@ Math operators
 `\biguplus`
 `\bigcap`
 `\bigcup`
-`\curlyvee`
-`\curlywedge`
-`\doublecap`
-`\doublecup`
 `\intop`
 `\prod`
 `\sum`
@@ -216,11 +212,34 @@ Greek letters
 
 Binary math operations
 
+`\amalg`
+`\ast`
+`\bigcirc`
+`\bullet`
+`\Cap`
 `\cdot`
 `\circ`
+`\Cup`
+`\curlyvee`
+`\curlywedge`
+`\ddagger`
 `\div`
+`\doublecap`
+`\doublecup`
+`\gtrdot`
+`\lessdot`
+`\lhd`
+`\mp`
+`\ominus`
 `\pm`
+`\sqcap`
+`\sqcup`
 `\times`
+`\unlhd`
+`\unrhd`
+`\uplus`
+`\wr`
+
 
 Relations
 
