@@ -105,6 +105,7 @@ Logic operators
 `\exists`
 `\nexists`
 `\therefore`
+`\because`
 
 Fraction functions
 
