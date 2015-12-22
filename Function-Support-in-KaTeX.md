@@ -328,6 +328,7 @@ Circled Symbols
 
 Assorted Symbols
 
+`\aleph`
 `\angle`
 `\backprime`
 `\barwedge`
@@ -342,19 +343,28 @@ Assorted Symbols
 `\Box`
 `\boxdot`
 `\checkmark`
+`\clubsuit`
 `\complement`
+`\dag`
 `\dagger`
 `\daleth`
+`\ddag`
 `\diagdown`
 `\diagup`
 `\diamond`
 `\Diamond`
+`\diamondsuit`
 `\digamma`
+`\ell`
 `\emptyset`
 `\eth`
 `\Finv`
+`\flat`
 `\gimel`
+`\hbar`
+`\heartsuit`
 `\hslash`
+`\Im`
 `\imath`
 `\infty`
 `\jmath`
@@ -362,9 +372,14 @@ Assorted Symbols
 `\lozenge`
 `\measuredangle`
 `\mho`
+`\nabla`
+`\natural`
 `\neg`
 `\partial`
 `\prime`
+`\Re`
+`\sharp`
+`\spadesuit`
 `\sphericalangle`
 `\square`
 `\star`
@@ -378,7 +393,9 @@ Assorted Symbols
 `\varnothing`
 `\vdots`
 `\veebar`
+`\wp`
 `\yen`
+
 
 Delimiters
 
