@@ -104,6 +104,7 @@ Logic operators
 `\forall`
 `\exists`
 `\nexists`
+`\therefore`
 
 Fraction functions
 
