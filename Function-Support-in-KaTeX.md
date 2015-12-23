@@ -204,17 +204,40 @@ Greek letters
 `\psi`
 `\omega`
 `\varepsilon`
+`\varkappa`
 `\vartheta`
 `\varpi`
 `\varrho`
 `\varsigma`
 `\varphi`
+`\digamma`
+
+Other alphabetic symbols
+
+`\imath`
+`\jmath`
+`\aleph`
+`\beth`
+`\gimel`
+`\daleth`
+`\eth`
+`\ell`
+`\hbar`
+`\hslash`
+`\Im`
+`\Re`
+`\wp`
+`\nabla`
+`\partial`
+
 
 Binary math operations
 
 `\amalg`
 `\ast`
+`\barwedge`
 `\bigcirc`
+`\boxdot`
 `\bullet`
 `\Cap`
 `\cdot`
@@ -238,6 +261,7 @@ Binary math operations
 `\unlhd`
 `\unrhd`
 `\uplus`
+`\veebar`
 `\wr`
 
 
@@ -521,11 +545,8 @@ Circled Symbols
 
 Assorted Symbols
 
-`\aleph`
 `\angle`
 `\backprime`
-`\barwedge`
-`\beth`
 `\bigstar`
 `\bigtriangledown`
 `\bigtriangleup`
@@ -533,44 +554,31 @@ Assorted Symbols
 `\blacksquare`
 `\blacktriangle`
 `\blacktriangledown`
+`\bot`
 `\Box`
-`\boxdot`
 `\checkmark`
 `\clubsuit`
 `\complement`
 `\dag`
 `\dagger`
-`\daleth`
 `\ddag`
 `\diagdown`
 `\diagup`
 `\diamond`
 `\Diamond`
 `\diamondsuit`
-`\digamma`
-`\ell`
 `\emptyset`
-`\eth`
 `\Finv`
 `\flat`
-`\gimel`
-`\hbar`
 `\heartsuit`
-`\hslash`
-`\Im`
-`\imath`
 `\infty`
-`\jmath`
 `\lnot`
 `\lozenge`
 `\measuredangle`
 `\mho`
-`\nabla`
 `\natural`
 `\neg`
-`\partial`
 `\prime`
-`\Re`
 `\sharp`
 `\spadesuit`
 `\sphericalangle`
@@ -582,11 +590,8 @@ Assorted Symbols
 `\triangledown`
 `\triangleleft`
 `\triangleright`
-`\varkappa`
 `\varnothing`
 `\vdots`
-`\veebar`
-`\wp`
 `\yen`
 
 
