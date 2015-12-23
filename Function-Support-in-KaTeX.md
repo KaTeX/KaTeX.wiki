@@ -563,12 +563,14 @@ Assorted Symbols
 `\blacktriangledown`
 `\bot`
 `\Box`
+`\cdots`
 `\checkmark`
 `\clubsuit`
 `\complement`
 `\dag`
 `\dagger`
 `\ddag`
+`\ddots`
 `\diagdown`
 `\diagup`
 `\diamond`
@@ -579,6 +581,7 @@ Assorted Symbols
 `\flat`
 `\heartsuit`
 `\infty`
+`\ldots`
 `\lnot`
 `\lozenge`
 `\measuredangle`
