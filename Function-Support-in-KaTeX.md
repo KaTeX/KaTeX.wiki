@@ -240,9 +240,11 @@ Binary math operations
 `\boxdot`
 `\bullet`
 `\Cap`
+`\cap`
 `\cdot`
 `\circ`
 `\Cup`
+`\cup`
 `\curlyvee`
 `\curlywedge`
 `\ddagger`
@@ -250,18 +252,23 @@ Binary math operations
 `\doublecap`
 `\doublecup`
 `\gtrdot`
+`\land`
+`\lor`
 `\lessdot`
 `\lhd`
 `\mp`
 `\ominus`
 `\pm`
+`\setminus`
 `\sqcap`
 `\sqcup`
 `\times`
 `\unlhd`
 `\unrhd`
 `\uplus`
+`vee`
 `\veebar`
+`\wedge`
 `\wr`
 
 
