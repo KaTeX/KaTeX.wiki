@@ -210,7 +210,6 @@ Greek letters
 `\varrho`
 `\varsigma`
 `\varphi`
-`\digamma`
 
 Other alphabetic symbols
 
