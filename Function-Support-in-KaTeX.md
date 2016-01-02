@@ -210,6 +210,7 @@ Greek letters
 `\varrho`
 `\varsigma`
 `\varphi`
+`\digamma`
 
 Other alphabetic symbols
 
@@ -241,6 +242,7 @@ Binary math operations
 `\Cap`
 `\cap`
 `\cdot`
+`\centerdot`
 `\circ`
 `\Cup`
 `\cup`
@@ -627,15 +629,19 @@ Delimiters
 `\updownarrow`
 `\Updownarrow`
 `\langle`
-`\lvert`
 `\rangle`
+`\lvert`
 `\rvert`
+`\lVert`
+`\rVert`
 `\lgroup`
 `\rgroup`
 `\lmoustache`
 `\rmoustache`
-`\lVert`
-`\rVert`
+`\ulcorner`
+`\urcorner`
+`\llcorner`
+`\lrcorner`
 
 <hr/>
 *Committed to master but not part of the most current release.
