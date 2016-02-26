@@ -309,6 +309,7 @@ Relations
 `\gg`
 `\ggg`
 `\gggtr`
+`\gt`*
 `\gtrapprox`
 `\gtreqless`
 `\gtreqqless`
@@ -328,6 +329,7 @@ Relations
 `\ll`
 `\lll`
 `\llless`
+`\lt`*
 `\mid`
 `\models`
 `\multimap`
