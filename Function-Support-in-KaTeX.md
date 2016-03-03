@@ -10,7 +10,7 @@ Environments
 `vmatrix`
 `Vmatrix`
 `cases`
-`aligned`*
+`aligned`†
 
 Extraneous functions
 
@@ -646,4 +646,4 @@ Delimiters
 `\lrcorner`
 
 <hr/>
-*Committed to master but not part of the most current release.
+† Committed to master but not part of the most current release.
