@@ -18,6 +18,7 @@ Extraneous functions
 `\text`
 `\color`
 `\overline`
+`\underline`<sup>†</sup>
 `\rule`
 `\KaTeX`
 
