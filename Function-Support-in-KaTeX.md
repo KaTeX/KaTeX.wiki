@@ -10,7 +10,7 @@ Environments
 `vmatrix`
 `Vmatrix`
 `cases`
-`aligned`<sup>†</sup>
+`aligned`
 
 Extraneous functions
 
@@ -18,7 +18,7 @@ Extraneous functions
 `\text`
 `\color`
 `\overline`
-`\underline`<sup>†</sup>
+`\underline`
 `\rule`
 `\KaTeX`
 
@@ -142,8 +142,8 @@ Style change functions
 `\textstyle`
 `\scriptstyle`
 `\scriptscriptstyle`
-`\limits`<sup>†</sup>
-`\nolimits`<sup>†</sup>
+`\limits`
+`\nolimits`
 
 Accent functions
 
@@ -310,7 +310,7 @@ Relations
 `\gg`
 `\ggg`
 `\gggtr`
-`\gt`<sup>†</sup>
+`\gt`
 `\gtrapprox`
 `\gtreqless`
 `\gtreqqless`
@@ -330,7 +330,7 @@ Relations
 `\ll`
 `\lll`
 `\llless`
-`\lt`<sup>†</sup>
+`\lt`
 `\mid`
 `\models`
 `\multimap`
@@ -516,18 +516,18 @@ Arrows
 
 Font functions
 
-`\mathrm`<sup>†</sup>
-`\mathit`<sup>†</sup>
-`\mathbf`<sup>†</sup>
-`\mathbb`<sup>†</sup>
-`\mathcal`<sup>†</sup>
-`\mathfrak`<sup>†</sup>
-`\mathscr`<sup>†</sup>
-`\mathsf`<sup>†</sup>
-`\mathtt`<sup>†</sup>
-`\Bbb`<sup>†</sup>
-`\bold`<sup>†</sup>
-`\frak`<sup>†</sup>
+`\mathrm`
+`\mathit`
+`\mathbf`
+`\mathbb`
+`\mathcal`
+`\mathfrak`
+`\mathscr`
+`\mathsf`
+`\mathtt`
+`\Bbb`
+`\bold`
+`\frak`
 
 Spacing functions
 
