@@ -575,6 +575,7 @@ Assorted Symbols
 `\dagger`
 `\ddag`
 `\ddots`
+`\degree`†
 `\diagdown`
 `\diagup`
 `\diamond`
@@ -588,10 +589,12 @@ Assorted Symbols
 `\ldots`
 `\lnot`
 `\lozenge`
+`\maltese`†
 `\measuredangle`
 `\mho`
 `\natural`
 `\neg`
+`\pounds`†
 `\prime`
 `\sharp`
 `\spadesuit`
