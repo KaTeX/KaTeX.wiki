@@ -223,6 +223,7 @@ Other alphabetic symbols
 `\daleth`
 `\eth`
 `\ell`
+`\Game`
 `\hbar`
 `\hslash`
 `\Im`
