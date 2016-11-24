@@ -142,7 +142,7 @@ Of course, one can also read the [WEB](https://en.wikipedia.org/wiki/WEB) (the p
 [sources of TeX](http://mirror.ctan.org/systems/knuth/dist/tex/tex.web),
 or the document one can create from this using `weave tex.web && pdftex tex`.
 
-For LaTeX, reading [`latex.ltx`](http://mirror.ctan.org/macros/latex/unpacked/latex.ltx) provides the definitions of most commands.
+For LaTeX, reading [`latex.ltx`](https://www.tug.org/svn/texlive/trunk/Master/texmf-dist/tex/latex/base/latex.ltx?view=co) provides the definitions of most commands.
 One can also have a look at the documented sources, compiled as [`source2e.pdf`](http://mirror.ctan.org/macros/latex/base/source2e.pdf) and included in most distributions.
 
 For many math features, `amsmath.sty` (or the corresponding documented source file [`amsmath.dtx`](http://mirror.ctan.org/macros/latex/required/amslatex/math/amsmath.dtx)) and [its dependencies](http://ctan.org/tex-archive/macros/latex/required/amslatex/math) are useful starting points.
