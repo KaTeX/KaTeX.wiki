@@ -10,7 +10,7 @@ Environments
 `vmatrix`
 `Vmatrix`
 `cases`
-`aligned`‡
+`aligned`
 
 Extraneous functions
 
@@ -654,8 +654,6 @@ Delimiters
 † Committed to master but not part of the most current release.
 
 ‡ Indicates an item whose behavior differs from AMS-LaTeX. Such as:
-
-* The `{aligned}` environment is similar to `{align*}`.
 
 * The `{array}` environment does not yet recognize the `\hline` command.
 
