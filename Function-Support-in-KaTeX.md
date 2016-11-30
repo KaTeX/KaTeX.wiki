@@ -2,7 +2,7 @@ This is a list of TeX functions supported by KaTeX. It is sorted into logical gr
 
 Environments
 
-`array`
+`array`‡
 `matrix`
 `bmatrix`
 `Bmatrix`
@@ -10,17 +10,17 @@ Environments
 `vmatrix`
 `Vmatrix`
 `cases`
-`aligned`
+`aligned`‡
 
 Extraneous functions
 
 `\sqrt`
 `\text`
-`\color`
+`\color`‡
 `\overline`
 `\underline`
-`\rule`
-`\KaTeX`
+`\rule`‡
+`\KaTeX`‡
 
 Delimiter sizing functions
 
@@ -311,7 +311,7 @@ Relations
 `\gg`
 `\ggg`
 `\gggtr`
-`\gt`
+`\gt`‡
 `\gtrapprox`
 `\gtreqless`
 `\gtreqqless`
@@ -331,7 +331,7 @@ Relations
 `\ll`
 `\lll`
 `\llless`
-`\lt`
+`\lt`‡
 `\mid`
 `\models`
 `\multimap`
@@ -652,3 +652,20 @@ Delimiters
 
 <hr/>
 † Committed to master but not part of the most current release.
+
+‡ Indicates an item whose behavior differs from AMS-LaTeX. Such as:
+
+* The `{aligned}` environment is similar to `{align*}`.
+
+* The `{array}` environment does not yet recognize the `\hline` command.
+
+* `\color` follows MathJax syntax and expects the affected math to be a parameter of the function, as in <br> `\color{blue}{math content}`. In contrast, LaTeX’s `\color` is a switch, as in `\color{blue} math content`.<br><br>
+For color definition, `\color` will accept the standard [predefined color names](https://en.wikibooks.org/wiki/LaTeX/Colors##Predefined_colors). It will also accept an RGB argument in CSS hexadecimal style. Thus, for blue content, one can write `\color{#0000FF}{content}`. `\color` does not recognize the `\color[RGB]{…}` syntax.
+
+* `\gt` can be used in place of the HTML reserved character `>`.
+
+* `\KaTeX` renders the KaTeX logo.
+
+* `\lt` can be used in place of the HTML reserved character `<`.
+
+* `\rule` will accept `em` or `ex` units only.
