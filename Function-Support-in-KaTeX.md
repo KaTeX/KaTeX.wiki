@@ -653,7 +653,7 @@ Delimiters
 <hr/>
 † Committed to master but not part of the most current release.
 
-‡ Indicates an item whose behavior differs from AMS-LaTeX. Such as:
+‡ Indicates an item whose behavior extends or differs from AMS-LaTeX. Such as:
 
 * The `{array}` environment does not yet recognize the `\hline` command.
 
@@ -667,3 +667,5 @@ For color definition, `\color` will accept the standard [predefined color names]
 * `\lt` can be used in place of the HTML reserved character `<`.
 
 * `\rule` will accept `em` or `ex` units only.
+
+* In pages that use `auto-render.min.js` or Markdown, KaTeX will render *only* the math content between math delimiters, such as `\(…\)` or `$ …$`. This differs from LaTeX or MathJax, which will also render math content between certain environment delimiters, such as `\begin{matrix}…\end{matrix}`.
