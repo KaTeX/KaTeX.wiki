@@ -120,6 +120,11 @@ Binomial functions
 `\dbinom`
 `\tbinom`
 
+Vertical Layout
+
+`\atop`†
+`\stackrel`†
+
 Overlap functions
 
 `\rlap`
