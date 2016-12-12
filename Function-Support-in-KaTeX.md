@@ -42,6 +42,7 @@ Delimiter sizing functions
 `\Bigg`
 `\left`
 `\right`
+`\middle`†
 
 Math operators 
 
@@ -106,6 +107,7 @@ Logic operators
 
 Fraction functions
 
+`/`
 `\over`
 `\frac`
 `\dfrac`
@@ -235,33 +237,48 @@ Other alphabetic symbols
 
 Binary math operations
 
+`+`
+`-`
 `\amalg`
 `\ast`
 `\barwedge`
 `\bigcirc`
 `\boxdot`
+`\boxminus`
+`\boxplus`
+`\boxtimes`
 `\bullet`
 `\Cap`
 `\cap`
 `\cdot`
+`\cdotp`
 `\centerdot`
 `\circ`
 `\Cup`
 `\cup`
 `\curlyvee`
 `\curlywedge`
-`\ddagger`
 `\div`
+`\divideontimes`
+`\dotplus`
+`\doublebarwedge`
 `\doublecap`
 `\doublecup`
 `\gtrdot`
+`\intercal`
 `\land`
+`\leftthreetimes`
+`\ldotp`
 `\lor`
 `\lessdot`
 `\lhd`
+`\ltimes`
 `\mp`
 `\ominus`
 `\pm`
+`\rhd`
+`\rightthreetimes`
+`\rtimes`
 `\setminus`
 `\sqcap`
 `\sqcup`
@@ -269,7 +286,7 @@ Binary math operations
 `\unlhd`
 `\unrhd`
 `\uplus`
-`vee`
+`\vee`
 `\veebar`
 `\wedge`
 `\wr`
@@ -277,6 +294,8 @@ Binary math operations
 
 Relations
 
+`\stackrel`†
+`=`
 `\approx`
 `\approxeq`
 `\asymp`
@@ -532,6 +551,7 @@ Font functions
 
 Spacing functions
 
+`~`
 `\!`
 <code>\ </code>
 `\,`
@@ -542,6 +562,7 @@ Spacing functions
 `\quad`
 `\space`
 `\phantom`
+`\kern`†
 
 Circled Symbols
 
@@ -557,6 +578,7 @@ Circled Symbols
 
 Assorted Symbols
 
+`'`
 `\angle`
 `\backprime`
 `\bigstar`
@@ -575,6 +597,7 @@ Assorted Symbols
 `\dag`
 `\dagger`
 `\ddag`
+`\ddagger`
 `\ddots`
 `\degree`†
 `\diagdown`
@@ -612,11 +635,15 @@ Assorted Symbols
 `\vdots`
 `\yen`
 
-
 Delimiters
 
+`(`
+`)`
+`[`
+`]`
 `\{`
 `\}`
+`|`
 `\lbrace`
 `\rbrace`
 `\lbrack`
@@ -649,6 +676,17 @@ Delimiters
 `\urcorner`
 `\llcorner`
 `\lrcorner`
+
+Class Assignment
+
+`\mathop`†
+`\mathord`†
+`\mathbin`†
+`\mathrel`†
+`\mathopen`†
+`\mathclose`†
+`\mathpunct`†
+`\mathinner`†
 
 <hr/>
 † Committed to master but not part of the most current release.
