@@ -619,7 +619,7 @@ Assorted Symbols
 `\lnot`
 `\lozenge`
 `\maltese`†
-`\mathellipsis`
+`\mathellipsis`†
 `\measuredangle`
 `\mho`
 `\natural`
@@ -632,7 +632,7 @@ Assorted Symbols
 `\square`
 `\star`
 `\surd`
-`\textellipsis`
+`\textellipsis`†
 `\top`
 `\triangle`
 `\triangledown`
