@@ -18,6 +18,7 @@ Extraneous functions
 `\text`
 `\color`‡
 `\overline`
+`\pod`†
 `\underline`
 `\rule`‡
 `\KaTeX`‡
@@ -248,6 +249,7 @@ Binary math operations
 `\ast`
 `\barwedge`
 `\bigcirc`
+`\bmod`†
 `\boxdot`
 `\boxminus`
 `\boxplus`
@@ -278,9 +280,11 @@ Binary math operations
 `\lessdot`
 `\lhd`
 `\ltimes`
+`\mod`†
 `\mp`
 `\ominus`
 `\pm`
+`\pmod`†
 `\rhd`
 `\rightthreetimes`
 `\rtimes`
@@ -568,6 +572,7 @@ Spacing functions
 `\space`
 `\phantom`
 `\kern`†
+`\mkern`†
 
 Circled Symbols
 
