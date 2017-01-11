@@ -18,7 +18,7 @@ Extraneous functions
 `\text`
 `\color`‡
 `\overline`
-`\pod`†
+`\pod`
 `\underline`
 `\rule`‡
 `\KaTeX`‡
@@ -43,7 +43,7 @@ Delimiter sizing functions
 `\Bigg`
 `\left`
 `\right`
-`\middle`†
+`\middle`
 
 Math operators 
 
@@ -123,8 +123,8 @@ Binomial functions
 
 Vertical Layout
 
-`\atop`†
-`\stackrel`†
+`\atop`
+`\stackrel`
 
 Overlap functions
 
@@ -174,6 +174,8 @@ Escaped characters
 `\&`
 `\_`
 `\colon`
+
+&nbsp;&nbsp;&nbsp;&nbsp;Also:  `--` `---` `` ` `` `'` ``` `` ``` `''`  will render as – — ‘ ’ “ ”
 
 Greek letters
 
@@ -249,7 +251,7 @@ Binary math operations
 `\ast`
 `\barwedge`
 `\bigcirc`
-`\bmod`†
+`\bmod`
 `\boxdot`
 `\boxminus`
 `\boxplus`
@@ -280,11 +282,11 @@ Binary math operations
 `\lessdot`
 `\lhd`
 `\ltimes`
-`\mod`†
+`\mod`
 `\mp`
 `\ominus`
 `\pm`
-`\pmod`†
+`\pmod`
 `\rhd`
 `\rightthreetimes`
 `\rtimes`
@@ -303,7 +305,7 @@ Binary math operations
 
 Relations
 
-`\stackrel`†
+`\stackrel`
 `=`
 `\approx`
 `\approxeq`
@@ -554,6 +556,12 @@ Font functions
 `\mathscr`
 `\mathsf`
 `\mathtt`
+`\textrm`
+`\textit`
+`\textbf`
+`\textsf`
+`\texttt`
+`\textnormal`
 `\Bbb`
 `\bold`
 `\frak`
@@ -571,8 +579,8 @@ Spacing functions
 `\quad`
 `\space`
 `\phantom`
-`\kern`†
-`\mkern`†
+`\kern`
+`\mkern`
 
 Circled Symbols
 
@@ -609,7 +617,7 @@ Assorted Symbols
 `\ddag`
 `\ddagger`
 `\ddots`
-`\degree`†
+`\degree`
 `\diagdown`
 `\diagup`
 `\diamond`
@@ -623,13 +631,13 @@ Assorted Symbols
 `\ldots`
 `\lnot`
 `\lozenge`
-`\maltese`†
-`\mathellipsis`†
+`\maltese`
+`\mathellipsis`
 `\measuredangle`
 `\mho`
 `\natural`
 `\neg`
-`\pounds`†
+`\pounds`
 `\prime`
 `\sharp`
 `\spadesuit`
@@ -637,7 +645,7 @@ Assorted Symbols
 `\square`
 `\star`
 `\surd`
-`\textellipsis`†
+`\textellipsis`
 `\top`
 `\triangle`
 `\triangledown`
@@ -691,14 +699,14 @@ Delimiters
 
 Class Assignment
 
-`\mathop`†
-`\mathord`†
-`\mathbin`†
-`\mathrel`†
-`\mathopen`†
-`\mathclose`†
-`\mathpunct`†
-`\mathinner`†
+`\mathop`
+`\mathord`
+`\mathbin`
+`\mathrel`
+`\mathopen`
+`\mathclose`
+`\mathpunct`
+`\mathinner`
 
 <hr/>
 † Committed to master but not part of the most current release.
@@ -716,6 +724,6 @@ For color definition, `\color` will accept the standard [predefined color names]
 
 * `\lt` can be used in place of the HTML reserved character `<`.
 
-* `\rule` will accept `em` or `ex` units only.
+* Unit of measure: KaTeX accepts `em` or `ex` only. This applies to: `\rule` and <code>\\\\[<em>distance</em>]</code> (used to define extra space between environment rows)
 
 * In pages that use `auto-render.min.js` or Markdown, KaTeX will render *only* the math content between math delimiters, such as `\(…\)` or `$ …$`. This differs from LaTeX or MathJax, which will also render math content between certain environment delimiters, such as `\begin{matrix}…\end{matrix}`.
