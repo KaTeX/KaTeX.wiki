@@ -11,6 +11,8 @@ Environments
 `Vmatrix`
 `cases`
 `aligned`
+`darray`†
+`dcases`†
 
 Extraneous functions
 
