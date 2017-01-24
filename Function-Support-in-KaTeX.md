@@ -714,6 +714,6 @@ For color definition, `\color` will accept the standard [predefined color names]
 
 * `\lt` can be used in place of the HTML reserved character `<`.
 
-* Unit of measure: KaTeX accepts `em` or `ex` only. This applies to: `\rule` and the <code>\\\\[<em>distance</em>]</code> row separator
+* Unit of measure: KaTeX accepts `em`, `ex`, or `mu` only. This applies to: `\kern`, `\mkern`, `\rule`, and the <code>\\\\[<em>distance</em>]</code> row separator
 
 * In pages that use `auto-render.min.js` or Markdown, KaTeX will render *only* the math content between math delimiters, such as `\(…\)` or `$ …$`. This differs from LaTeX or MathJax, which will also render math content between certain environment delimiters, such as `\begin{matrix}…\end{matrix}`.
