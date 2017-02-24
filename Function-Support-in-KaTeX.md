@@ -254,6 +254,7 @@ Other alphabetic symbols
 `\nabla`
 `\partial`
 
+&nbsp;&nbsp;&nbsp;&nbsp;Also, the `\text{…}` function will accept characters from [Latin-1](http://www.unicode.org/charts/PDF/U0080.pdf), [Cyrillic](http://unicode.org/charts/PDF/U0400.pdf), or CJK (Hiragana, Katakana, CJK ideograms, and Hangul).
 
 Binary math operations
 
