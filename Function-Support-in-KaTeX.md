@@ -137,6 +137,8 @@ Vertical Layout
 
 `\atop`
 `\stackrel`
+`\overset`†
+`\underset`†
 
 Overlap functions
 
@@ -560,6 +562,7 @@ Arrows
 
 Font functions
 
+`\rm`† `\it`† `\bf`† `\sf`† `\tt`†<br>
 `\mathrm` `\mathit` `\mathbf` `\mathsf` `\mathtt` `\mathbb` `\mathcal` `\mathfrak` `\mathscr`<br>
 `\textrm` `\textit` `\textbf` `\textsf` `\texttt`
 `\textnormal`
