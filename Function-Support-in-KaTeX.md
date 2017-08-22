@@ -719,7 +719,7 @@ Class Assignment
 
 * The `{array}` environment does not yet recognize the `\hline` command.
 
-* `\color` follows MathJax syntax and expects the affected math to be a parameter of the function, as in `\color{blue}{math content}`. In contrast, LaTeX’s `\color` is a switch, as in `\color{blue} math content`.<br><br>
+* `\color`: If the `colorIsTextColor` rendering option is true, \color will work like LaTeX's \textcolor, and take two arguments (e.g., \color{blue}{hello}), which matches the old behavior of KaTeX (pre-0.8.0). If false (the default), \color will work like LaTeX's \color, and take one argument (e.g., \color{blue}hello). In both cases, \textcolor works as in LaTeX (e.g., \textcolor{blue}{hello}).<br><br>
 For color definition, `\color` will accept the standard HTML [predefined color names](https://www.w3schools.com/colors/colors_names.asp). It will also accept an RGB argument in CSS hexadecimal style. Thus, for blue content, one can write `\color{#0000FF}{content}`. KaTeX does not recognize the `\color[RGB]{…}` syntax.
 
 * `\gt` can be used in place of the HTML reserved character `>`.
