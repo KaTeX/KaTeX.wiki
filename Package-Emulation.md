@@ -16,7 +16,7 @@ There are several exceptions, however. Below is a list of exceptions and the LaT
 
 ### KaTeX ###
 
-`\katex`
+`\KaTeX`
 
 ### MathJax ###
 
