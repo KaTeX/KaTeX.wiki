@@ -1,6 +1,6 @@
-Most KaTeX functions emulate AMS-LaTeX behavior. That is, they emulate LaTeX running with the `amsmath` package, the `amsfonts` package, and the `amssymb` package installed.
+Most KaTeX functions emulate AMS-LaTeX behavior. That is, they emulate LaTeX running with the `amsmath` package, the `amsfonts` package, and the `amssymb` package installed (via `\usepackage{amsmath,amsfonts,amssymb}`).
 
-There are several exceptions, however. Below is a list of exceptions and the LaTeX packages that they emulate.
+There are several exceptions, however. Below is a list of additional functions from other LaTeX packages that are emulated by KaTeX.
 
 ### cancel package ###
 
