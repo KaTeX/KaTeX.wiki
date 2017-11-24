@@ -34,6 +34,10 @@ There are several exceptions, however. Below is a list of additional functions f
 
 `\Overrightarrow`
 
+### txfonts/pxfonts package ###
+
+`\notni`
+
 ### ulem package ###
 
 `\sout`
