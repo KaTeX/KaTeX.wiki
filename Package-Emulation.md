@@ -14,6 +14,10 @@ There are several exceptions, however. Below is a list of additional functions f
 
 `\xlongequal` `\xtwoheadleftarrow` `\xtwoheadrightarrow` `\xtofrom`
 
+### hyperref package ###
+
+`href`
+
 ### KaTeX ###
 
 `\KaTeX`
