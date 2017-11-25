@@ -16,7 +16,7 @@ There are several exceptions, however. Below is a list of additional functions f
 
 ### hyperref package ###
 
-`href`
+`\href`
 
 ### KaTeX ###
 
