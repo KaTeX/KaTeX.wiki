@@ -118,7 +118,7 @@ Extension architecture (#762)
 
 Right-to-left (#343)
 
-\\def, \\newcommand (#250)
+\\def, \\newcommand (#250) (KaTeX macros can be defined in the [rendering options](https://github.com/Khan/KaTeX#rendering-options))
 
 \\DeclareMathOperator
 
@@ -130,7 +130,7 @@ Right-to-left (#343)
 
 \\require
 
-Auto-break
+Auto-break (#327, #1023)
 
 Automatic left/right delimiters, as in `nath` package (#806)
 
@@ -138,7 +138,7 @@ Equation numbering (#350)
 
 Canvas output
 
-SVG output
+SVG output (#375)
 
 Intermediate representation (HAST?)
 
