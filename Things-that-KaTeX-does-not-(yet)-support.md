@@ -88,6 +88,8 @@ Measurement, spacing, shifts
 
 \\negthickspace, \\negthinspace
 
+\\nobreakspace (KaTeX supports ~, \\space, and <*backslash* followed by *a space*>
+
 \\raise*distance*
 
 \\rotatebox (#681)
@@ -159,7 +161,6 @@ MathJax non-standard functions
 | \\enclose      |                               |
 | \\mathtip      |                               |
 | \\Newextarrow  |                               |
-| \\nobreakspace | KaTeX supports \~ and \\space |
 | \\Rule         | KaTeX supports \\rule         |
 | \\Space        |                               |
 | \\texttip      |                               |
