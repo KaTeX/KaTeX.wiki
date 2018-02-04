@@ -88,7 +88,7 @@ Measurement, spacing, shifts
 
 \\negthickspace, \\negthinspace
 
-\\nobreakspace (KaTeX supports ~, \\space, and <*backslash* followed by *a space*>
+\\nobreakspace (KaTeX supports ~, \\space, and <*backslash* followed by *a space*>)
 
 \\raise*distance*
 
