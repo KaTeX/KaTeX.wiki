@@ -1,6 +1,3 @@
-Things that KaTeX does not (yet) support.
-=========================================
-
 This is a list of functions, features, and extensions that KaTeX does not currently support. It is **not** comprehensive. Sources include KaTeX’s GitHub [Issues pages](https://github.com/khan/katex/issues) and the list at <http://utensil-site.github.io/available-in-katex/>.
 
 Things committed to master but not yet released
