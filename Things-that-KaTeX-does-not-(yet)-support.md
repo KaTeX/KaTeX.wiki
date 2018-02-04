@@ -162,7 +162,7 @@ MathJax non-standard functions
 | \\mathtip      |                               |
 | \\Newextarrow  |                               |
 | \\Rule         | KaTeX supports \\rule         |
-| \\Space        |                               |
+| \\Space        | KaTeX supports \\space        |
 | \\texttip      |                               |
 | \\Tiny         | KaTeX supports \\tiny         |
 | \\unicode      |                               |
