@@ -147,6 +147,8 @@ Macros
 
 \\if, \\fi, \\ifx, \\else, \\ifmmode
 
+\\def, \\newcommand
+
 MathJax non-standard functions
 ------------------------------
 
