@@ -51,8 +51,6 @@ Functions from LaTeX packages
 
 \\hbox
 
-\\hskip
-
 \\includegraphics (#898)
 
 \\leftroot, \\uproot
@@ -81,6 +79,8 @@ Measurement, spacing, shifts
 ----------------------------
 
 \\>
+
+\\hskip
 
 \\moveleft, \\moveright
 
