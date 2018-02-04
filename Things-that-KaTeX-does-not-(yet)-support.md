@@ -158,6 +158,7 @@ MathJax non-standard functions
 |----------------|-------------------------------|
 | \\array        | KaTeX supports \\begin{array} |
 | \\cases        | KaTeX supports \\begin{cases} |
+| \class, \cssId |                               |
 | \\enclose      |                               |
 | \\mathtip      |                               |
 | \\Newextarrow  |                               |
