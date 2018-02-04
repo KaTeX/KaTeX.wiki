@@ -61,7 +61,7 @@ Functions from LaTeX packages
 
 \\oiint, \\oiiint (#392)
 
-\\overbracket, ⎵
+\\overbracket, \\underbracket
 
 \\projlim, \\varprojlim, \\injlim, \\varinjlim, \\varliminf, \\varlimsup
 
