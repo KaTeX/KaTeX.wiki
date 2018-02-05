@@ -9,3 +9,5 @@ Most of the information about KaTeX is contained in the [README.md](https://gith
 [[Examining TeX]] – For tips about how to work out how TeX and LaTeX process some input.
 
 [[Package Emulation]] – For information about which LaTeX packages are emulated.
+
+[[Things that KaTeX does not (yet) support]]
