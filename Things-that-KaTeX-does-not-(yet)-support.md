@@ -3,7 +3,7 @@ This is a list of functions, features, and extensions that KaTeX does not curren
 Things committed to master but not yet released
 -----------------------------------------------
 
-⟨ ⟩, \\mathring, \\varGamma, \\varDelta, \\varTheta, \\varLambda, \\varXi, \\varPi, \\varSigma, \\varUpsilon, \\varPhi, \\varPsi, \\varOmega,
+⟨ ⟩, \\mathring, \\varGamma, \\varDelta, \\varTheta, \\varLambda, \\varXi, \\varPi, \\varSigma, \\varUpsilon, \\varPhi, \\varPsi, \\varOmega, \\nobreakspace
 
 Array nuances
 -------------
@@ -89,8 +89,6 @@ Measurement, spacing, shifts
 \\mspace
 
 \\negthickspace, \\negthinspace
-
-\\nobreakspace (KaTeX supports ~, \\space, and <*backslash* followed by *a space*>)
 
 \\raise*distance*
 
