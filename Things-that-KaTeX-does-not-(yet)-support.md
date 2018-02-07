@@ -49,6 +49,8 @@ Functions from LaTeX packages
 
 \\cfrac (#85)
 
+\\euro
+
 \\genfrac
 
 \\hbox
