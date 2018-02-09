@@ -3,7 +3,7 @@ This is a list of functions, features, and extensions that KaTeX does not curren
 Things committed to master but not yet released
 -----------------------------------------------
 
-⟨ ⟩, \\mathring, \\varGamma, \\varDelta, \\varTheta, \\varLambda, \\varXi, \\varPi, \\varSigma, \\varUpsilon, \\varPhi, \\varPsi, \\varOmega, \\nobreakspace
+`⟨` `⟩` `≔` `≕`, \\mathring, \\varGamma, \\varDelta, \\varTheta, \\varLambda, \\varXi, \\varPi, \\varSigma, \\varUpsilon, \\varPhi, \\varPsi, \\varOmega, \\nobreakspace
 
 Array nuances
 -------------
@@ -13,7 +13,7 @@ Array nuances
 Characters for direct input
 ----------
 
-⊥ ⊨ ≔ ≕ ≐ ≝ ⋗ ⋖ © ∌ € ₹ ₽, astrosymbols (#373),
+⊥ ⊨ ≝ ⋗ ⋖ © ∌ € ₹ ₽
 
 Fonts
 -----
@@ -35,6 +35,8 @@ Upright lower-case Greek (#564)
 Functions from LaTeX packages
 -----------------------------
 
+astrosymbols (#373)
+
 \\above
 
 \\atopwithdelims, \\overwithdelims
@@ -43,11 +45,11 @@ Functions from LaTeX packages
 
 \\buildrel
 
-\\dddot
-
 \\cancelto
 
 \\cfrac (#85)
+
+\\dddot
 
 \\euro
 
