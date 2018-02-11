@@ -55,8 +55,6 @@ astrosymbols (#373)
 
 \\genfrac
 
-\\hbox
-
 \\includegraphics (#898)
 
 \\leftroot, \\uproot
