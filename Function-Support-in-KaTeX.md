@@ -1,6 +1,3 @@
-Function Support in KaTeX
-=========================
-
 This is a list of TeX functions supported by KaTeX. It is sorted into logical groups.
 
 There is another version of this page, [with working examples](https://khan.github.io/KaTeX/function-support.html).
