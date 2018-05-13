@@ -41,7 +41,7 @@ Array nuances
 Characters for direct input
 ----------
 
-⊥ ⊨ ≝ ⋗ ⋖ © ∌ € ₹ ₽
+⊥ ⊨ ⋗ ⋖ © ∌ € ₹ ₽
 
 Fonts
 -----
@@ -69,6 +69,8 @@ astrosymbols (#373)
 
 \\atopwithdelims, \\overwithdelims
 
+\\bigominus, \\bigoslash, \\bigsqcap   (#1222)
+
 \\brace, \\brack
 
 \\buildrel
@@ -83,6 +85,8 @@ astrosymbols (#373)
 
 \\genfrac
 
+\\iddots (#1223)
+
 \\includegraphics (#898)
 
 \\leftroot, \\uproot
@@ -90,6 +94,8 @@ astrosymbols (#373)
 \\newline (#171)
 
 \\oiint, \\oiiint (#392)
+
+\\operatorname* (#1242)
 
 \\overbracket, \\underbracket
 
@@ -100,6 +106,8 @@ astrosymbols (#373)
 \\substack
 
 \\tag (#899)
+
+\\widecheck  (#1221)
 
 \\wideparen (#560)
 
