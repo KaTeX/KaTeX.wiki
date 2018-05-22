@@ -137,7 +137,7 @@ Right-to-left (#343)
 
 Automatic left/right delimiters, as in `nath` package (#806)
 
-Equation numbering (#350)
+Equation numbering (#350)  (KaTeX does support `\tag`)
 
 Canvas output
 
