@@ -56,8 +56,6 @@ astrosymbols (#373)
 
 \\leftroot, \\uproot
 
-\\newline (#171)
-
 \\oiint, \\oiiint (#392)
 
 \\operatorname* (#1242)
@@ -69,8 +67,6 @@ astrosymbols (#373)
 \\sideset
 
 \\substack
-
-\\tag (#899)
 
 \\widecheck  (#1221)
 
@@ -137,7 +133,7 @@ Right-to-left (#343)
 
 Automatic left/right delimiters, as in `nath` package (#806)
 
-Equation numbering (#350)  (KaTeX does support `\tag`)
+Equation numbering (#350)  (KaTeX supports `\tag`)
 
 Canvas output
 
@@ -150,7 +146,7 @@ Macros
 
 \\if, \\fi, \\ifx, \\else, \\ifmmode
 
-\\def, \\newcommand
+\\newcommand
 
 MathJax non-standard functions
 ------------------------------
