@@ -23,8 +23,6 @@ Blackboard bold for small letters and digits (#473)
 
 \\textsc, i.e., small caps (#471)
 
-Persian, Arabic alphabet and numerals (#212 and #729)
-
 Upright lower-case Greek (#564)
 
 Functions from LaTeX packages
