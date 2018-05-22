@@ -125,7 +125,7 @@ Extension architecture (#762)
 
 Right-to-left (#343)
 
-\\def, \\newcommand (#250) (KaTeX macros can be defined in the [rendering options](https://github.com/Khan/KaTeX#rendering-options))
+\\newcommand (#250) (KaTeX macros can be defined via `\gdef` or in the [rendering options](https://github.com/Khan/KaTeX#rendering-options))
 
 \\DeclareMathOperator
 
