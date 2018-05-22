@@ -8,7 +8,7 @@ Array nuances
 Characters for direct input
 ----------
 
-⊥ ⊨ ⋗ ⋖ © ∌ € ₹ ₽
+⊥ ⊤ ¬ ⊨ ⋗ ⋖ ∌ ‼ ¡
 
 Fonts
 -----
