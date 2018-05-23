@@ -15,6 +15,8 @@ Environments
 
 equation
 
+picture
+
 split
 
 Fonts
