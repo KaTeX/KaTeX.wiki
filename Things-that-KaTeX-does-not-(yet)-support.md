@@ -10,6 +10,13 @@ Characters for direct input
 
 ⊥ ⊤ ¬ ⊨ ⋗ ⋖ ∌ ‼ ¡
 
+Environments
+-----
+
+equation
+
+split
+
 Fonts
 -----
 
