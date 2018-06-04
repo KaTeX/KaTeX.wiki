@@ -93,7 +93,7 @@ Direct Input: `Γ Δ Θ Λ Ξ Π Σ Υ Φ Ψ Ω`<br>
 Direct Input: `ℂ ℍ ℕ ℙ ℚ ℝ ℤ ∂ ð ∇ ℑ ℓ ℘ ℜ Ⅎ ℵ ℶ ℷ ℸ ⅁`<br> 
 `ÀÁÂÃÄÅÆÇÈÉÊËÌÍÎÏÐÑÒÓÔÕÖÙÚÛÜÝÞß<br>àáâãäåçèéêëìíîïðñòóôöùúûüýþÿ`
 
-**Letters inside `\\text{}`**
+**Letters inside `\text{}`**
 
 `\text{…}` will accept functions: `\aa` `\AA` `\ae` `\AE` `\oe` `\OE` `\o` `\O` `\ss` `\i` `\j`
 
