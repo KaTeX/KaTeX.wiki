@@ -8,7 +8,7 @@ Array nuances
 Characters for direct input
 ----------
 
-⊥ ⊤ ¬ ⊨ ⋗ ⋖ ∌ ‼ ¡
+⋗ ⋖ ¡
 
 Environments
 -----
@@ -51,8 +51,6 @@ astrosymbols (#373)
 
 \\cancelto
 
-\\cfrac (#85)
-
 \\dddot
 
 \\euro
@@ -76,8 +74,6 @@ astrosymbols (#373)
 \\sideset
 
 \\substack
-
-\\widecheck  (#1221)
 
 \\wideparen (#560)
 
@@ -136,7 +132,7 @@ Right-to-left (#343)
 
 \\newenvironment (#37)
 
-\\renewcommand, \\renewenvironment
+\\renewenvironment
 
 \\require
 
@@ -154,8 +150,6 @@ Macros
 ------
 
 \\if, \\fi, \\ifx, \\else, \\ifmmode
-
-\\newcommand
 
 MathJax non-standard functions
 ------------------------------
