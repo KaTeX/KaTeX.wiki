@@ -2,6 +2,12 @@ Most KaTeX functions emulate AMS-LaTeX behavior. That is, they emulate LaTeX run
 
 There are several exceptions, however. Below is a list of additional functions from other LaTeX packages that are emulated by KaTeX.
 
+### arydshln package ###
+
+`\hdashline`
+
+`:` column separator in `array` environment
+
 ### cancel package ###
 
 `\cancel` `\bcancel` `\xcancel`
@@ -21,6 +27,10 @@ There are several exceptions, however. Below is a list of additional functions f
 ### KaTeX ###
 
 `\KaTeX`
+
+### mathabx ###
+
+`\widecheck`
 
 ### MathJax ###
 
