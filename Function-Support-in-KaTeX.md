@@ -16,7 +16,7 @@ For a list of things that are not (yet) in KaTeX, there is a [wiki page](https:
 | `\breve`     | `\widetilde` | `\undergroup`          | `\underlinesegment` |
 | `\check`     | `\vec`       | `\overleftharpoon`     | `\overrightharpoon` |
 | `\dot`       | `\overline`  | `\Overrightarrow`      | `\utilde`           |
-| `\ddot`      | `\underline` |                        |                     |
+| `\ddot`      | `\underline` | `\widecheck`           |                     |
 
 ***Accent functions inside \\text{…}***
 
@@ -29,9 +29,9 @@ For a list of things that are not (yet) in KaTeX, there is a [wiki page](https:
 | `( )`                | `\lgroup`<br>`\rgroup` | `\lceil`<br>`\rceil`           | `\uparrow`     |
 | `[ ]`                | `\lbrack`<br>`\rbrack` | `\lfloor`<br>`\rfloor`         | `\downarrow`   |
 | `{ }`                | `\lbrace`<br>`\rbrace` | `\lmoustache`<br>`\rmoustache` | `\updownarrow` |
-| `⟨ ⟩`                | `\langle`<br>`\rangle` | `\lt`<br>`\gt`                 | `\Uparrow`     |
-| `\|`                  | `\vert`                | `\ulcorner`<br>`\urcorner`     | `\Downarrow`   |
-| `\\|`                 | `\Vert`                | `\llcorner`<br>`\lrcorner`     | `\Updownarrow` |
+| `⟨ ⟩`                 | `\langle`<br>`\rangle` | `\lt`<br>`\gt`                 | `\Uparrow`     |
+| `\|`                 | `\vert`                | `\ulcorner`<br>`\urcorner`     | `\Downarrow`   |
+| `\\|`                | `\Vert`                | `\llcorner`<br>`\lrcorner`     | `\Updownarrow` |
 | `\lvert`<br>`\rvert` | `\lVert`<br>`\rVert`   | `\left.`                       | `\right.`      |
 | `\backslash`         |                        |                                |                |
 
@@ -49,11 +49,13 @@ For a list of things that are not (yet) in KaTeX, there is a [wiki page](https:
 `array` `matrix` `bmatrix` `Bmatrix` `pmatrix` `vmatrix` `Vmatrix` <br>
 `aligned` `alignedat` `gathered` `cases` `darray` `dcases`
 
-Acceptable line separators include: `\\`, `\cr`, and `\cr[distance]`. *Distance* can be written with any of the [KaTeX units](#units).
+Acceptable line separators include: `\\`, `\cr`, `\\[distance]`, and `\cr[distance]`. *Distance* can be written with any of the [KaTeX units](#units). `\hline` and `\hdashline` are supported.
 
-The `{array}` environment does not yet support `\hline`.
+The `{array}` environment supports `|` and `:` vertical separators.
 
-##HTML
+The `{array}` environment does not yet support `\cline` or `\multicolumn`.
+
+## HTML
 
 \\href{https://khan.github.io/KaTeX/}{katex}
 
@@ -61,7 +63,7 @@ The `{array}` environment does not yet support `\hline`.
 
 **Greek Letters**
 
-Direct Input: `Γ Δ Θ Λ Ξ Π Σ Υ Φ Ψ Ω`<br>
+Direct Input: `Α Β Γ Δ Ε Ζ Η Θ Ι Κ Λ Μ Ν Ξ Ο Π Ρ Σ Τ Υ Φ Χ Ψ Ω`<br>
 `α β γ δ ϵ ζ η θ ι κ λ μ ν ξ o π ρ σ τ υ ϕ χ ψ ω ε ϑ ϖ ϱ ς φ`
 
 |||||
@@ -85,38 +87,45 @@ Direct Input: `Γ Δ Θ Λ Ξ Π Σ Υ Φ Ψ Ω`<br>
 
 ||||||
 |------------|-----------|----------|---------|----------|
-| `\imath`   | `\jmath`  | `\aleph` | `\beth` | `\gimel` |
-| `\daleth`  | `\eth`    | `\Finv`  | `\Game` | `\ell`   |
-| `\hbar`    | `\hslash` | `\Im`    | `\Re`   | `\wp`    |
-| `\partial` | `\nabla`  | `\Bbbk`  |         |          |
+| `imath`    | `\eth`    | `\Im`      | `\text{\aa}`   | `\text{\o}`  |
+| `\jmath`   | `\Finv`   | `\Re`      | `\text{\AA}`   | `\text{\O}`  |
+| `\aleph`   | `\Game`   | `\wp`      | `\text{\ae}`   | `\text{\ss}` |
+| `\beth`    | `\ell`    | `\partial` | `\text{\AE}`   | `\text{\i}`  |
+| `\gimel`   | `\hbar`   | `\nabla`   | `\text{\oe}`   | `\text{\j}`  |
+| `\daleth`  | `\hslash` | `\Bbbk`    | `\text{\OE}`   |              |
 
 Direct Input: `ℂ ℍ ℕ ℙ ℚ ℝ ℤ ∂ ð ∇ ℑ ℓ ℘ ℜ Ⅎ ℵ ℶ ℷ ℸ ⅁`<br> 
 `ÀÁÂÃÄÅÆÇÈÉÊËÌÍÎÏÐÑÒÓÔÕÖÙÚÛÜÝÞß<br>àáâãäåçèéêëìíîïðñòóôöùúûüýþÿ`
 
-**Letters inside `\text{}`**
+**Unicode Mathematical Alphanumeric Symbols**
 
-`\text{…}` will accept functions: `\aa` `\AA` `\ae` `\AE` `\oe` `\OE` `\o` `\O` `\ss` `\i` `\j`
+| Item         |  Range        |  Item               |  Range        |
+|--------------|---------------|---------------------|---------------|
+| Bold         |  A-Z a-z 0-9  |  Double-struck      |  A-Z k        |
+| Italic       |  A-Z a-z      |  Sans serif         |  A-Z a-z 0-9  |
+| Bold Italic  |  A-Z a-z      |  Sans serif bold    |  A-Z a-z 0-9  |
+| Script       |  A-Z          |  Sans serif italic  |  A-Z a-z      |
+| Fractur      |  A-Z a-z      |  Monospace          |  A-Z a-z 0-9  |
 
-`\text{…}` will also accept Unicode characters from:
+## Unicode
 
-| **Script**       | **Unicode Range** | **Script**                  | **Unicode Range** |
-|:-----------------|:------------------|:----------------------------|:------------------|
-| Latin-1          | 0080 – 00FF       | Malayalam                   | 0D00 – 0D7F       |
-| Latin<br>Extended A | 0100 – 017F       | Sinhala                     | 0D80 – 0DFF       |
-| Latin<br>Extended B | 0180 – 024F       | Thai                        | 0E00 – 0E7F       |
-| Cyrillic         | 0400 – 04FF       | Lao                         | 0E80 – 0EFF       |
-| Devanagari       | 0900 – 097F       | Tibetan                     | 0F00 – 0FFF       |
-| Bengali          | 0980 – 09FF       | Georgian                    | 10A0 – 10FF       |
-| Gurmukhi         | 0A00 – 0A7F       | CJK symbols and punctuation | 3000 – 303F       |
-| Gujarati         | 0A80 – 0AFF       | Hiragana                    | 3040 – 309F       |
-| Oriya            | 0B00 – 0B7F       | Katakana                    | 30A0 – 30FF       |
-| Tamil            | 0B80 – 0BFF       | CJK ideograms               | 4E00 – 9FAF       |
-| Telugu           | 0C00 – 0C7F       | Hangul                      | AC00 – D7AF       |
-| Kannada          | 0C80 – 0CFF       | Full width punctuation      | FF00 – FF60       |
+The letters listed above will render in any KaTeX rendering mode.
+
+If the KaTeX rendering mode is set to `strict: false` or `strict:"warn"` (default), then KaTeX will accept all Unicode letters. The letters not listed above will be rendered from system fonts, not KaTeX-supplied fonts, so their typography may clash. They may also cause small vertical alignment issues. KaTeX has detailed metrics for glyphs in Latin, Greek, and Cyrillic, but other glyphs are treated as if they are each as tall as the letter M.
+
+For Persian composite characters, a user-supplied [plug-in](https://github.com/HosseinAgha/persian-katex-plugin) is under development.
 
 ## Annotation
 
-`\cancel` `\bcancel` `\xcancel` `\sout` `\overbrace` `\underbrace` `\boxed` `\not`
+`\cancel` `\bcancel` `\xcancel` `\sout` `\overbrace` `\underbrace` `\boxed` `\not` `\tag` `tag*`
+
+## Line Breaks
+
+KaTeX 0.10.0+ will insert automatic line breaks in inline math after relations or binary operators such as “=” or “+”. These can be suppressed by placing math inside a pair of braces, as in `{F=ma}`.
+
+Hard line breaks are `\\` and `\newline`.
+
+In display math, KaTeX does not insert automatic line breaks. It ignores display math hard line breaks when rendering option `strict: true`.
 
 ## Overlap
 
@@ -137,9 +146,9 @@ Direct Input: `ℂ ℍ ℕ ℙ ℚ ℝ ℤ ∂ ð ∇ ℑ ℓ ℘ ℜ Ⅎ ℵ �
 | `\quad`         | 1 em space         | `\vphantom{content}`  | a strut the height of content         |
 | `\qquad`        | 2 em space         |                       |                                       |
 | `\~`            | non-breaking space |                       |                                       |
-| `\space`        | non-breaking space |                       |                                       |
+| `\space`        |  space             |                       |                                       |
 | `\nobreakspace` | non-breaking space |                       |                                       |
-| `\space`        | non-breaking space |                       |                                       |
+| `\space`        |  space             |                       |                                       |
 
 **Notes:**
 
@@ -165,11 +174,23 @@ Direct Input: `ℂ ℍ ℕ ℙ ℚ ℝ ℤ ∂ ð ∇ ℑ ℓ ℘ ℜ Ⅎ ℵ �
 | `\ni`      | `\lor`        | `\leftrightarrow` | `\iff`                       |
 | `\notni`   |               |                   |                              |
 
-Direct Input: `∀ ∴ ∁ ∵ ∃ ∣ ∈ ∉ ∋ ⊂ ⊃ ∧ ∨ ↦ → ← ↔ ℂ ℍ ℕ ℙ ℚ ℝ ℤ`
+Direct Input: `∀ ∴ ∁ ∵ ∃ ∣ ∈ ∉ ∋ ⊂ ⊃ ∧ ∨ ↦ → ← ↔ ¬ ℂ ℍ ℕ ℙ ℚ ℝ ℤ`
 
 ## Macros
 
-Before macros can be used, they must be defined in the KaTeX [rendering options](https://github.com/Khan/KaTeX#rendering-options). Available functions include:
+* `\\def\\macroname#1#2…{definition}`
+* `\\gdef\\macroname#1#2…{definition}`
+* `\\global\\def\\macroname#1#2…{definition}`
+* `\\newcommand\\macroname\[numargs]{definition}`
+* `\\renewcommand\\macroname\[numargs]{definition}`
+* `\\providecommand\\macroname\[numargs]{definition}`
+
+Macros can also be defined in the KaTeX [rendering options](https://github.com/Khan/KaTeX#rendering-options).
+
+Macros accept up to ten arguments: #1, #2, etc.
+
+`\gdef` and `\global\def` macros will persist between math expressions.
+Available functions include:
 
 `\mathchoice` `\TextOrMath` `\@ifstar` `\@ifnextchar` `\@firstoftwo` `\@secondoftwo` `\relax`
 
@@ -222,7 +243,7 @@ Direct Input: `+ - / \* ⋅ ± × ÷ ∓ ∔ ∧ ∨ ∩ ∪ ≀ ⊎ ⊓ ⊔ ⊕
 
 **Fractions**
 
-`\frac` `\dfrac` `\tfrac` `\over` `/`
+`\frac` `\dfrac` `\tfrac` `\cfrac` `\over` `/`
 
 **Math Operators**
 
@@ -280,7 +301,7 @@ Functions on the right side of this table can take `\limits`.
 
 Direct Input: `= \< > : ∈ ∋ ∝ ∼ ∽ ≂ ≃ ≅ ≈ ≊ ≍ ≎ ≏ ≐ ≑ ≒ ≓ ≖ ≗ ≜ ≡ ≤ ≥ ≦ ≧`<br>
 `≫ ≬ ≳ ≷ ≺ ≻ ≼ ≽ ≾ ≿ ⊂ ⊃ ⊆ ⊇ ⊏ ⊐ ⊑ ⊒ ⊢ ⊣ ⊩ ⊪ ⊸ ⋈ ⋍ ⋐ ⋑ ⋔ ⋙ ⋛ ⋞ ⋟ ⌢ ⌣`<br>
-⩾ ⪆ ⪌ ⪕ ⪖ ⪯ ⪰ ⪷ ⪸ ⫅ ⫆ ≔ ≕ ⩴
+`⩾ ⪆ ⪌ ⪕ ⪖ ⪯ ⪰ ⪷ ⪸ ⫅ ⫆ ≲ ⩽ ⪅ ≶ ⋚ ⪋ ⟂ ⊨ ≔ ≕ ⩴`
 
 **Negated Relations**
 
@@ -304,7 +325,7 @@ Direct Input: `= \< > : ∈ ∋ ∝ ∼ ∽ ≂ ≃ ≅ ≈ ≊ ≍ ≎ ≏ ≐ 
 | `\ngeq`      | `\nshortparallel` | `\nVdash`           |                  |
 | `\ngeqq`     | `\nsim`           | `\precnapprox`      |                  |
 
-Direct Input: `∉ ∤ ∦ ≁ ≆ ≠ ≨ ≩ ≮ ≯ ≰ ≱ ⊀ ⊁ ⊈ ⊉ ⊊ ⊋ ⊬ ⊭ ⊮ ⊯ ⋠ ⋡`<br>
+Direct Input: `∉ ∌ ∤ ∦ ≁ ≆ ≠ ≨ ≩ ≮ ≯ ≰ ≱ ⊀ ⊁ ⊈ ⊉ ⊊ ⊋ ⊬ ⊭ ⊮ ⊯ ⋠ ⋡`<br>
 `⋦ ⋧ ⋨ ⋩ ⋬ ⋭ ⪇ ⪈ ⪉ ⪊ ⪵ ⪶ ⪹ ⪺ ⫋ ⫌`
 
 ## Arrows
@@ -412,7 +433,7 @@ One can stack font family, font weight, and font shape by using the `\textXX` v
 | `\textless`          | `\textbraceleft`      | `\textbraceright` | `\infty`         |
 | `\textgreater`       | `\KaTeX`              | `\LaTeX`          | `\TeX`           |
 
-Direct Input: `£ ¥ ∇ ∞ · ∠ ∡ ∢ ♠ ♡ ♢ ♣ ♭ ♮ ♯ ✓`
+Direct Input: `£ ¥ ∇ ∞ · ∠ ∡ ∢ ♠ ♡ ♢ ♣ ♭ ♮ ♯ ✓ …  ⋮  ⋯  ⋱  ! ‼`
 
 ## Units
 
