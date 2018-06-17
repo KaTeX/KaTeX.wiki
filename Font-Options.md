@@ -2,9 +2,8 @@ By changing the variables in the `fonts.less` file, several properties of the wa
 
 ### Kinds of fonts used
 
-The default build of KaTeX includes each of the needed fonts in four different formats: `eot`, `ttf`, `woff`, and `woff2`.
+The default build of KaTeX includes each of the needed fonts in three different formats: `ttf`, `woff`, and `woff2`.
 
-- `eot`s are included to support IE 8 (IE 7 and IE 6 also support `eot`s, but the KaTeX javascript and css is not supported by them).
 - `ttf`s are included to support old versions of Chrome, Safari, Firefox, etc. (By old, I mean Firefox 3.5, Chrome <5, Safari <=5.1 all of which are no longer supported: see [woff](http://caniuse.com/#search=woff) vs [ttf](http://caniuse.com/#search=ttf)).
 - `woff` is the format that is most widely supported (all modern browsers support it), so it probably provides the most benefit to being included. 
 - `woff2`s are included for very new versions of Chrome, because they are much smaller and faster to load.
@@ -13,8 +12,8 @@ Based on this information and what you want to support with your website, you mi
 
 For example, if you wanted to create a trimmed down version of KaTeX, you could only include the `woff` files and gain the most support with the least number of files. To do this:
 
-1. Set `@use-eot`, `@use-ttf`, and `@use-woff2` to `false` at the top of [fonts.less](https://github.com/Khan/KaTeX/blob/master/static/fonts.less).
-2. Rebuild KaTeX by running `make build` from the top-level directory.
+1. Set `@use-ttf`, and `@use-woff2` to `false` at the top of [fonts.less](https://github.com/Khan/KaTeX/blob/master/static/fonts.less).
+2. Rebuild KaTeX by running `npm run build` from the top-level directory.
 3. Include only the `build/fonts/*.woff2` files in your distribution.
 
 ### Location of font files
