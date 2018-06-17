@@ -26,4 +26,7 @@ The default build of KaTeX expects the KaTeX fonts to be located in a directory 
 
 ### Font Size
 
-The default font-size of KaTeX math is 21% larger than the surrounding text. That can be reset in CSS as, for example, <br>`    .katex { font-size: 1em !important; }`
+The default font-size of KaTeX math is 21% larger than the surrounding text. That can be reset in CSS as, for example,
+```css
+.katex { font-size: 1em !important; }
+```
