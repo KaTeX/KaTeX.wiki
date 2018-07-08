@@ -1,5 +1,14 @@
 This is a list of functions, features, and extensions that KaTeX does not currently support. It is **not** comprehensive. Sources include KaTeX’s GitHub [Issues pages](https://github.com/khan/katex/issues) and the list at <http://utensil-site.github.io/available-in-katex/>.
 
+Things merged into KaTeX master but not yet released.
+-------------
+
+\oiint \oiiint
+
+\brace \brack
+
+\genfrac \above
+
 Array nuances
 -------------
 
@@ -18,6 +27,8 @@ equation
 picture
 
 split
+
+CD
 
 Fonts
 -----
@@ -39,13 +50,9 @@ Functions from LaTeX packages
 
 astrosymbols (#373)
 
-\\above
-
 \\atopwithdelims, \\overwithdelims
 
 \\bigominus, \\bigoslash, \\bigsqcap   (#1222)
-
-\\brace, \\brack
 
 \\buildrel
 
@@ -55,15 +62,11 @@ astrosymbols (#373)
 
 \\euro
 
-\\genfrac
-
 \\iddots (#1223)
 
 \\includegraphics (#898)
 
 \\leftroot, \\uproot
-
-\\oiint, \\oiiint (#392)
 
 \\operatorname* (#1242)
 
