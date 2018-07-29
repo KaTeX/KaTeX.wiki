@@ -1,0 +1,1 @@
+This page has moved to the [documentation](https://khan.github.io/KaTeX/docs/supported.html).
