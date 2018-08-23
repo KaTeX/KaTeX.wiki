@@ -1,9 +1,9 @@
 ## 0. Preparing a Release
 
+* Open a version tracking meta-issue and/or milestone
 * Check new commits since the last version: https://github.com/Khan/KaTeX/compare/(last_version_tag)...master, check for breaking changes and determine new [semantic version](https://semver.org/).
 * Update [`CHANGELOG.md`](https://github.com/Khan/KaTeX/blob/master/CHANGELOG.md), following guidelines of [www.keepachangelog.com](https://keepachangelog.com/en/1.0.0/).
 * Update [`docs/supported.md`](https://github.com/Khan/KaTeX/blob/master/docs/supported.md) and [`docs/support_table.md`](https://github.com/Khan/KaTeX/blob/master/docs/support_table.md).
-* Open a version tracking meta-issue and/or milestone
 * Add a SSH key with write access to Khan/KaTeX to ssh-agent and login to npm account with katex ownership using `npm login`
 
 ## 1. Creating a Release Branch
