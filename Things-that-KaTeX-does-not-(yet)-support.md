@@ -1,3 +1,5 @@
+The list of supported/not supported functions is available at the [documentation](https://katex.org/docs/support_table.html).
+
 This is a list of functions, features, and extensions that KaTeX does not currently support. It is **not** comprehensive. Sources include KaTeX’s GitHub [Issues pages](https://github.com/khan/katex/issues) and the list at <http://utensil-site.github.io/available-in-katex/>.
 
 Things merged into KaTeX master but not yet released.
