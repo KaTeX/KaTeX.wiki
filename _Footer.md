@@ -1,1 +1,1 @@
-$a^2$
+The KaTeX documentation is available at https://katex.org.
