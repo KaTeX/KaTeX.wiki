@@ -1,1 +1,0 @@
-This page has moved to the [documentation](https://katex.org/docs/supported.html).
