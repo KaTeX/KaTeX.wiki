@@ -52,6 +52,14 @@ There are several exceptions, however. Below is a list of additional functions f
 
 `\notni`
 
+### statmath package ###
+
+`\argmin `\argmax`
+
+### stmaryrd package ###
+
+`\llbracket` `\rrbracket`
+
 ### ulem package ###
 
 `\sout`
