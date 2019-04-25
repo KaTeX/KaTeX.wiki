@@ -56,6 +56,10 @@ There are several exceptions, however. Below is a list of additional functions f
 
 `\argmin `\argmax`
 
+### stix package ###
+
+`\lBrace` `\rBrace`
+
 ### stmaryrd package ###
 
 `\llbracket` `\rrbracket`
