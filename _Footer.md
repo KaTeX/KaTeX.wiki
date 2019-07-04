@@ -1,1 +1,0 @@
-<img src="https://eigo-lab.com/wp-content/uploads/goodjob.jpg" width=50%>
