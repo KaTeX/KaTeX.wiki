@@ -8,6 +8,10 @@ There are several exceptions, however. Below is a list of additional functions f
 
 `:` column separator in `array` environment
 
+### bm package ###
+
+`\bm`
+
 ### cancel package ###
 
 `\cancel` `\bcancel` `\xcancel`
