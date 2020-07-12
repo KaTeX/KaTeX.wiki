@@ -29,5 +29,4 @@ If KaTeX source code has been changed due to another PR or addressing reviews, i
 > If the remote name of Khan/KaTeX is not `origin`, set an environment variable `ORIGIN` to the remote name in step 3.
 2. Pull latest commits: `git pull`
 3. Run the release script with `-p` option: `./release.sh -p (version to release) (next version)`
-4. If GitHub Pages branch is protected, open a pull request against `gh-pages` from `v(version to release)-gh-pages`
-5. Create a release note for tag `v(version to release)`, add changelog and upload `katex.tar.gz` and `katex.zip` from the root
+4. Create a release note for tag `v(version to release)`, add changelog and upload `katex.tar.gz` and `katex.zip` from the root
