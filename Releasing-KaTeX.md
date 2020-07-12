@@ -28,5 +28,5 @@ If KaTeX source code has been changed due to another PR or addressing reviews, i
 
 > If the remote name of Khan/KaTeX is not `origin`, set an environment variable `ORIGIN` to the remote name in step 3.
 2. Pull latest commits: `git pull`
-3. Run the release script with `-p` option: `./release.sh -p (version to release) (next version)`
+3. Run the release script with `-p` option: `./release.sh -p (version to release)`
 4. Create a release note for tag `v(version to release)`, add changelog and upload `katex.tar.gz` and `katex.zip` from the root
